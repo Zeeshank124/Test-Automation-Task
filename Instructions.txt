@@ -1,0 +1,17 @@
+First open project in Visual Studio Code
+Run npm run install:all in terminal 
+For more information read the readme file
+After that run the following scripts
+"scripts": {
+    "install:all": "cd todo-backend && npm install && cd ../todo-frontend && npm install",
+    "start:backend": "cd todo-backend && npm start",
+    "start:frontend": "cd todo-frontend && npm start",
+    "test:backend": "cd todo-backend && npm test",
+    "test:frontend": "cd todo-frontend && npm test -- --watchAll=false",
+    "test:e2e:cypress": "cd todo-frontend && npm run cypress:run",
+    "test:e2e:playwright": "cd todo-frontend && npm run playwright:test",
+    "test:all": "npm run test:backend && npm run test:frontend && npm run test:e2e:cypress",
+    "build:frontend": "cd todo-frontend && npm run build",
+    "lint": "echo 'Linting would go here'",
+    "clean": "rm -rf todo-backend/node_modules todo-frontend/node_modules"
+  },
